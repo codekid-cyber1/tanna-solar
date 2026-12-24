@@ -1,0 +1,18 @@
+{
+  "wide": {
+    "count": 400,
+    "step": 1,
+    "grid": 3,
+    "width": 1280,
+    "height": 720,
+    "sheets": 45
+  },
+  "tall": {
+    "count": 400,
+    "step": 1,
+    "grid": 3,
+    "width": 720,
+    "height": 1440,
+    "sheets": 45
+  }
+}
